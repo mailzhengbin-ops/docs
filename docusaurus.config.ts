@@ -143,6 +143,8 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
+      // gpt：代码高亮
+      additionalLanguages: ['php'],
     },
   } satisfies Preset.ThemeConfig,
 };
