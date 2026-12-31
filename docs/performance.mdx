@@ -10,8 +10,7 @@ Job、Queue、Worker
 | Worker（工作进程） | 从指定的 Queue 中获取 Job 并执行 |
 
 ### 1.创建Job
-```php
-// Jobs/ImportDeck.php
+```php title="Jobs/ImportDeck.php"
 
 class ImportDeck implements ShouldQueue {
     use Queueable;
