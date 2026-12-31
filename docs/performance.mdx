@@ -73,7 +73,7 @@ php artisan queue:work redis --queue=high,imports,default
 **注意：** 以上命令只删除数据库中的失败任务记录，不会删除 Job 类文件或正常队列任务。
 
 ### Supervisor
-```bash
+```ini
 [program:laravel-worker]
 process_name=%(program_name)s_%(process_num)02d
 command=php /home/forge/app.com/artisan queue:work --sleep=3 --tries=3 --max-time=3600
