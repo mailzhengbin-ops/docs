@@ -11,12 +11,11 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
+    title: 'sdd-starter-kit',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        SDD Starter Kit 是一个面向 AI 的需求文档脚手架，提供一套可直接复用的需求模板，帮助您构建更符合您意图的产品
       </>
     ),
   },
