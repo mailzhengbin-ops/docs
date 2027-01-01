@@ -29,7 +29,7 @@ echo $env:HTTPS_PROXY
 ## Git
 
 ```bash
-# 初始化git仓库
+# 初始化git仓库（在项目内执行，一个独立项目对应一个Git仓库）
 git init
 
 # 提交全部改动到暂存区
