@@ -26,10 +26,8 @@ echo $env:HTTPS_PROXY
 ```
 
 
-## Git管理
+## Git
 
-拉取项目
-git clone https://github.com/mailzhengbin-ops/coding_notes.git
 ```bash
 # 初始化git仓库
 git init
@@ -75,6 +73,9 @@ git push -u origin master
 git push origin --delete 分支名
 
 git branch -D plan
+
+# 项目拉取到本地
+git clone https://github.com/mailzhengbin-ops/coding_notes.git
 ```
 
 ## 配置Agent
