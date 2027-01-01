@@ -1,8 +1,6 @@
-
-
 https://101.96.241.63:26417/418b52fe
 
-## 代理代理
+## powershell代理
 ```powershell
 # 启动
 $env:HTTP_PROXY="http://127.0.0.1:7897"
@@ -10,7 +8,23 @@ $env:HTTPS_PROXY="http://127.0.0.1:7897"
 # 验证
 echo $env:HTTP_PROXY
 echo $env:HTTPS_PROXY
+
+# 持久化配置
+[Environment]::SetEnvironmentVariable("HTTP_PROXY", "http://127.0.0.1:7897", "User")
+[Environment]::SetEnvironmentVariable("HTTPS_PROXY", "http://127.0.0.1:7897", "User")
+
+# 验证
+echo $env:HTTP_PROXY
+echo $env:HTTPS_PROXY
+
+## 取消配置
+[Environment]::SetEnvironmentVariable("HTTP_PROXY", $null, "User")
+[Environment]::SetEnvironmentVariable("HTTPS_PROXY", $null, "User")
+
+
 ```
+
+
 ## Git管理
 
 拉取项目
